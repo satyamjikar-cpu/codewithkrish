@@ -1,0 +1,164 @@
+/* Reset basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1ebeb;
+}
+
+/* ====================================================
+   UPER WALE CONTENT KI CSS (NAVY BLUE HEADER)
+   ==================================================== */
+.main-header {
+    background: linear-gradient(to right, #001f3f, #003366, #004080);
+    padding: 12px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo span {
+    color: #ffd700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+.nav-links li a:hover {
+    color: #ffd700;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+.search-input {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    font-size: 14px;
+    width: 180px;
+}
+.search-button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #333;
+    color: #fff;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+.search-button:hover {
+    background-color: #555;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.sign-in {
+    background-color: #ffffff;
+    color: #333;
+}
+.sign-in:hover {
+    background-color: #dfe2e7;
+}
+.login {
+    color: #000000;
+}
+.login:hover {
+    background-color: #dfe2e7;
+}
+
+/* New Content Area Container */
+.page-wrapper {
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Mobile Responsiveness for Header */
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+.page-wrapper {
+    background-image: url('IMG1.jpg.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90.5vh; /* Yeh line zaroori hai taaki khali wrapper ki height poore screen jitni ho */
+}
+
+/* starts welcome to codewithkrish */
+
+.welcome-container{
+    text-align: center;
+    justify-content: center; 
+    align-items: center;
+    background-position: center;
+    background-size: cover;display: flex;
+    flex-direction: column;      
+    min-height: 85vh;         
+    text-align: center;
+    
+}
+
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 45px;
+    
+}
+
+p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: bold;
+}

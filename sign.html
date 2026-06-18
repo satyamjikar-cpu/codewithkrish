@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Signup - Fixed</title>
+    <link rel="stylesheet" href="sign.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <h3 class="logo">CodeWith<span>Krish</span></h3>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home  </a></li>
+                <li><a href="2about.html">About</a></li>
+                <li><a href="3courses.html">Courses</a></li>
+                <li><a href="4contact.html">Contact</a></li>
+                <li><a href="5notes.html">Notes</a></li>
+                <li><a href="6category.html">Category</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Search Here..." />
+                <button class="search-button">Search</button>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn sign-in" id="navSignInBtn">Sign In</button>
+                <button class="btn login" id="navLoginBtn">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-wrapper">
+       
+        <div class="container" id="container">
+            
+            <div class="form-container sign-up-container">
+                <form action="#">
+                    <h1>Create Account</h1>
+                    <div class="social-container">
+                        <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <span class="form-text">or use your email for registration</span>
+                    <input type="text" placeholder="Name" required />
+                    <input type="email" placeholder="Email" required />
+                    <input type="password" placeholder="Password" required />
+                    <button class="main-btn login-gradient">Sign Up</button>
+                </form>
+            </div>
+
+            <div class="form-container sign-in-container">
+                <form action="#">
+                    <h1>Log In</h1>
+                    <div class="social-container">
+                        <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <span class="form-text">or use your account</span>
+                    <input type="email" placeholder="@gmail.com" required />
+                    <input type="password" placeholder="••••••" required />
+                    <a href="#" class="forgot-link">Forgot your password?</a>
+                    <button class="main-btn login-gradient">Login</button>
+                </form>
+            </div>
+
+            <div class="overlay-container">
+                <div class="overlay">
+                    <div class="overlay-panel overlay-left">
+                        <h1>Welcome Back!</h1>
+                        <p>To keep connected with us please login with your personal info</p>
+                        <button class="ghost-btn" id="signIn">login</button>
+                    </div>
+                    <div class="overlay-panel overlay-right">
+                        <h1>Hello, Friend!</h1>
+                        <p>Enter your personal details and start your journey with us</p>
+                        <button class="ghost-btn" id="signUp">SIGN UP</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Purane overlay wale elements
+        const signUpButton = document.getElementById('signUp');
+        const signInButton = document.getElementById('signIn');
+        const container = document.getElementById('container');
+
+        // NEW: Navbar ke naye buttons ko select kiya
+        const navSignInBtn = document.getElementById('navSignInBtn');
+        const navLoginBtn = document.getElementById('navLoginBtn');
+
+        if (container) {
+            // 1. Niche wale inner buttons ka logic
+            if (signUpButton) {
+                signUpButton.addEventListener('click', () => {
+                    container.classList.add("right-panel-active");
+                });
+            }
+
+            if (signInButton) {
+                signInButton.addEventListener('click', () => {
+                    container.classList.remove("right-panel-active");
+                });
+            }
+
+            // 2. NEW LOGIC: Upar navbar ke "Sign In" button par click karne se animation khulegi (Right-panel active hoga)
+            if (navSignInBtn) {
+                navSignInBtn.addEventListener('click', () => {
+                    container.classList.add("right-panel-active");
+                });
+            }
+
+            // 3. NEW LOGIC: Upar navbar ke "Login" button par click karne se animation wapas jayegi (Right-panel remove hoga)
+            if (navLoginBtn) {
+                navLoginBtn.addEventListener('click', () => {
+                    container.classList.remove("right-panel-active");
+                });
+            }
+        }
+    </script>
+</body>
+</html>

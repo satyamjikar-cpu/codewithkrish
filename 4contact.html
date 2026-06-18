@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- CONTACT -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com;"
+    />
+    <title>Contact Us | CodeWithKrish</title>
+    <link rel="stylesheet" href="4contact.css" />
+  </head>
+  <body>
+    <!-- 1. Navy Blue Header Bar Layer -->
+    <header class="main-header">
+      <nav class="navbar">
+        <!-- Logo Section -->
+        <h3 class="logo">CodeWith<span>Krish</span></h3>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+          <li><a href="index.html">Home  </a></li>
+          <li><a href="2about.html">About</a></li>
+          <li><a href="3courses.html">Courses</a></li>
+          <li><a href="4contact.html">Contact</a></li>
+          <li><a href="5notes.html">Notes</a></li>
+          <li><a href="6category.html">Category</a></li>
+        </ul>
+
+
+        <!-- Search Bar Section -->
+        <div class="search-box">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search Here..."
+          />
+          <button class="search-button">Search</button>
+        </div>
+
+        <!-- Action Buttons Section -->
+        <div class="nav-buttons">
+          <a href="sign.html">
+          <button class="btn sign-in">Sign In</button>
+          <button class="btn login">Login</button>
+        </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 2. Contact Main Content Container (from image_a62c99_2.jpg) -->
+    <main class="page-wrapper">
+      <section class="contact-container">
+        <!-- Left Side Content -->
+        <div class="contact-info">
+          <h1>Contact Us</h1>
+          <p class="intro-text">
+            We are available for questions, feedback, or collaboration
+            opportunities. Let us know how we can help!
+          </p>
+          <p class="email-text">
+            You can also contact us at
+            <a href="mailto:contact@codewithkrish.com"
+              >contact@codewithkrish.com</a
+            >
+            for any payment or course access related queries.
+          </p>
+
+          <!-- Image Area -->
+          <div class="contact-image">
+            <!-- image_a62c99_2.jpg wali photo ka path yahan lagaayein -->
+            <img src="your-photo.jpg" alt="Contact Person Image" />
+          </div>
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="contact-form-container">
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your Name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="Email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                placeholder="Your 10-digit Indian Number"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Subject" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="5"
+                placeholder="Type your message here."
+                required
+              ></textarea>
+            </div>
+
+            <!-- reCAPTCHA Mockup -->
+            <div class="captcha-container">
+              <div class="captcha-box">
+                <input type="checkbox" id="not-robot" />
+                <label for="not-robot">I'm not a robot</label>
+              </div>
+              <div class="captcha-logo">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/a/ad/RecaptchaLogo.svg"
+                  alt="reCAPTCHA"
+                  width="25"
+                />
+                <span>reCAPTCHA</span>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

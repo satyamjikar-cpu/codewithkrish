@@ -1,0 +1,284 @@
+/* Reset basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* ====================================================
+   1. NAVY BLUE HEADER STYLING 
+   ==================================================== */
+.main-header {
+    background: linear-gradient(to right, #001f3f, #003366, #004080);
+    padding: 12px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.logo span {
+    color: #ffd700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+.nav-links li a:hover {
+    color: #ffd700;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+.search-input {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    font-size: 14px;
+    width: 180px;
+}
+.search-button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #333;
+    color: #fff;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    font-weight: 600;
+}
+.search-button:hover {
+    background-color: #555;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.sign-in {
+    background-color: #ffffff;
+    color: #333;
+}
+.sign-in:hover {
+    background-color: #f0f0f0;
+}
+.login {
+    color: #000000;
+}
+.login:hover {
+    background-color: #dfe2e7;
+}
+
+/* ====================================================
+   2. CONTACT SECTION STYLING (image_a62c99_2.jpg)
+   ==================================================== */
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 65px);
+    padding: 50px 20px;
+}
+
+.contact-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* Left Side text config */
+.contact-info {
+    flex: 1.1;
+}
+
+.contact-info h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.contact-info .intro-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.contact-info .email-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.contact-info .email-text a {
+    color: #003366;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-info .email-text a:hover {
+    text-decoration: underline;
+}
+
+/* Rounded image container like screenshot */
+.contact-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: block;
+}
+
+/* Right Side form box */
+.contact-form-container {
+    flex: 0.9;
+    background: #ffffff;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #666;
+}
+
+/* reCAPTCHA Layout */
+.captcha-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #d3d3d3;
+    background-color: #f9f9f9;
+    border-radius: 3px;
+    padding: 12px;
+    width: 100%;
+    max-width: 304px;
+}
+
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.captcha-box input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.captcha-box label {
+    font-size: 14px;
+    color: #000;
+}
+
+.captcha-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 8px;
+    color: #555;
+}
+
+/* Grey Submit Button matching sample */
+.submit-btn {
+    background-color: #7f8c8d;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #6c7a7b;
+}
+
+/* Responsive adjustment for mobiles */
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}

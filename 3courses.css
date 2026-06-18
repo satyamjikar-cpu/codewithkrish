@@ -1,0 +1,461 @@
+/* Reset basic styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+/* ====================================================
+   UPER WALE CONTENT KI CSS (NAVY BLUE HEADER)
+   ==================================================== */
+.main-header {
+  background: linear-gradient(to right, #001f3f, #003366, #004080);
+  padding: 12px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo span {
+  color: #ffd700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+.nav-links li a:hover {
+  color: #ffd700;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+}
+.search-input {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px 0 0 20px;
+  outline: none;
+  font-size: 14px;
+  width: 180px;
+}
+.search-button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+.search-button:hover {
+  background-color: #555;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.sign-in {
+  background-color: #ffffff;
+  color: #333;
+}
+.sign-in:hover {
+  background-color: #f0f0f0;
+}
+.login {
+    color: #000000;
+}
+.login:hover {
+    background-color: #dfe2e7;
+}
+
+/* New Content Area Container */
+.page-wrapper {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Mobile Responsiveness for Header */
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* allcards */
+
+.allcards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  
+}
+
+/*  crad1 */
+
+.card1 {
+  background-color: rgb(255, 255, 255);
+
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 40px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image1 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content1 h1,
+.content1 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button1 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button1 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card2 */
+
+.card2 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image2 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content2 h1,
+.content2 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button2 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button2 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card3 */
+.card3 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image3 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content3 h1,
+.content3 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button3 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button3 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card4 */
+.card4 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image4 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content4 h1,
+.content4 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button4 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button4 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card5 */
+.card5 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image5 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content5 h1,
+.content5 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button5 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button5 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card6 */
+.card6 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image6 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content6 h1,
+.content6 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button6 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button6 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card7 */
+.card7 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image7 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content7 h1,
+.content7 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button7 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button7 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
+
+/* card8 */
+.card8 {
+  background-color: rgb(255, 255, 255);
+  width: 285px;
+  height: 420px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px;
+  margin-left: 25px;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.image8 img {
+  border-radius: 10px 10px 0px 0px;
+  height: 180px;
+}
+
+.content8 h1,
+.content8 p {
+  margin: 2px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button8 {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.button8 button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: blue;
+  background-color: rgb(192, 192, 245);
+}
